@@ -1,280 +1,18 @@
-# Sustainable-Energy-and-Efficiency
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Sustainable Energy & Efficiency</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        
-        body {
-            background: linear-gradient(to bottom, #0c3d5a, #1c6e8c);
-            color: #f5f5f5;
-            line-height: 1.6;
-        }
-        
-        header {
-            background: rgba(12, 61, 90, 0.9);
-            padding: 1.5rem;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-        }
-        
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: #4ecdc4;
-            display: flex;
-            align-items: center;
-        }
-        
-        .logo i {
-            margin-right: 0.5rem;
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-        }
-        
-        .nav-links li {
-            margin-left: 2rem;
-        }
-        
-        .nav-links a {
-            color: #f5f5f5;
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-        
-        .nav-links a:hover {
-            color: #4ecdc4;
-        }
-        
-        .hero {
-            text-align: center;
-            padding: 5rem 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        
-        .hero h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1.5rem;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-        }
-        
-        .hero p {
-            font-size: 1.4rem;
-            margin-bottom: 2.5rem;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .btn {
-            display: inline-block;
-            background: #4ecdc4;
-            color: #0c3d5a;
-            padding: 1rem 2.5rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s;
-            border: 2px solid #4ecdc4;
-        }
-        
-        .btn:hover {
-            background: transparent;
-            color: #4ecdc4;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 2rem;
-        }
-        
-        .section-title {
-            text-align: center;
-            margin-bottom: 3rem;
-            font-size: 2.5rem;
-            color: #4ecdc4;
-        }
-        
-        .energy-cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 4rem;
-        }
-        
-        .card {
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 15px;
-            padding: 2rem;
-            text-align: center;
-            transition: transform 0.3s;
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .card:hover {
-            transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.15);
-        }
-        
-        .card i {
-            font-size: 3.5rem;
-            color: #4ecdc4;
-            margin-bottom: 1.5rem;
-        }
-        
-        .card h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-        }
-        
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 4rem;
-        }
-        
-        .stat-box {
-            background: rgba(78, 205, 196, 0.2);
-            padding: 1.5rem;
-            border-radius: 10px;
-            text-align: center;
-        }
-        
-        .stat-box h3 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-        
-        .energy-chart {
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 15px;
-            padding: 2rem;
-            margin-bottom: 4rem;
-            backdrop-filter: blur(10px);
-        }
-        
-        .chart-container {
-            height: 300px;
-            position: relative;
-            margin-top: 2rem;
-        }
-        
-        .bar {
-            position: absolute;
-            bottom: 0;
-            width: 50px;
-            border-radius: 5px 5px 0 0;
-            transition: height 0.5s;
-        }
-        
-        .bar-label {
-            position: absolute;
-            bottom: -30px;
-            text-align: center;
-            width: 50px;
-            font-size: 0.9rem;
-        }
-        
-        .tips {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-        
-        .tip {
-            background: rgba(255, 255, 255, 0.1);
-            padding: 1.5rem;
-            border-radius: 10px;
-            backdrop-filter: blur(10px);
-        }
-        
-        .tip h3 {
-            color: #4ecdc4;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-        }
-        
-        .tip i {
-            margin-right: 0.5rem;
-        }
-        
-        footer {
-            background: #0c3d5a;
-            padding: 3rem 2rem;
-            text-align: center;
-            margin-top: 4rem;
-        }
-        
-        .footer-content {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        
-        .footer-content p {
-            margin: 1.5rem 0;
-        }
-        
-        .social-icons {
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            margin-top: 1.5rem;
-        }
-        
-        .social-icons a {
-            color: #f5f5f5;
-            font-size: 1.5rem;
-            transition: color 0.3s;
-        }
-        
-        .social-icons a:hover {
-            color: #4ecdc4;
-        }
-        
-        @media (max-width: 768px) {
-            .nav-links {
-                display: none;
-            }
-            
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-            
-            .hero p {
-                font-size: 1.2rem;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 </head>
 <body>
+    <div class="slideshow">
+        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Solar Panels">
+        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Wind Turbines">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Hydroelectric Dam">
+        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Biomass Energy">
+    </div>
     <header>
         <nav>
             <div class="logo">
@@ -287,15 +25,34 @@
                 <li><a href="#stats">Statistics</a></li>
                 <li><a href="#tips">Tips</a></li>
             </ul>
+            <div class="auth-buttons">
+                <button id="profileBtn" class="btn">Profile</button>
+            </div>
         </nav>
     </header>
-
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeProfileModal">&times;</span>
+            <h2>Login to Your Profile</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn login-btn">Login</button>
+            </form>
+            <div id="googleSignInBtn"></div>
+        </div>
+    </div>
     <section class="hero">
         <h1>Powering the Future with Sustainable Energy</h1>
         <p>Discover how renewable energy sources and efficiency measures can reduce carbon emissions and create a sustainable future for our planet.</p>
         <a href="#sources" class="btn">Explore Solutions</a>
     </section>
-
     <section id="sources" class="container">
         <h2 class="section-title">Renewable Energy Sources</h2>
         <div class="energy-cards">
@@ -316,7 +73,6 @@
             </div>
         </div>
     </section>
-
     <section id="stats" class="container">
         <h2 class="section-title">Energy Statistics</h2>
         <div class="stats">
@@ -337,7 +93,6 @@
                 <p>Reduction in carbon emissions with transition</p>
             </div>
         </div>
-
         <div class="energy-chart">
             <h3>Global Renewable Energy Growth</h3>
             <div class="chart-container" id="chart">
@@ -345,7 +100,6 @@
             </div>
         </div>
     </section>
-
     <section id="efficiency" class="container">
         <h2 class="section-title">Energy Efficiency</h2>
         <div class="energy-cards">
@@ -366,7 +120,6 @@
             </div>
         </div>
     </section>
-
     <section id="tips" class="container">
         <h2 class="section-title">Energy Saving Tips</h2>
         <div class="tips">
@@ -384,67 +137,578 @@
             </div>
         </div>
     </section>
-
     <footer>
         <div class="footer-content">
             <h3>Join the Sustainable Energy Movement</h3>
             <p>Small changes in our daily lives can collectively make a significant impact on our planet's future.</p>
             <div class="social-icons">
-                <a href="https://x.com/Saurabh_S03?t=9nG6GtgBvC5_Unav1V7sxg&s=09"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.instagram.com/saurabh_singh065?igsh=bndzdDh5M2s1YjRw"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/saurabh-singh-patel-96719b31a"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/Saurabh_S03?t=9nG6GtgBvC5_Unav1V7sxg&s=09" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/saurabh_singh065?igsh=bndzdDh5M2s1YjRw" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/saurabh-singh-patel-96719b31a" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
             <p>&copy; 2025 EcoEnergy. All rights reserved.</p>
         </div>
     </footer>
 
-    <script>
-        // Create energy chart
-        document.addEventListener('DOMContentLoaded', function() {
-            const chart = document.getElementById('chart');
-            const energyData = [
-                {source: 'Solar', value: 45, color: '#FFD700'},
-                {source: 'Wind', value: 35, color: '#87CEEB'},
-                {source: 'Hydro', value: 25, color: '#4169E1'},
-                {source: 'Biomass', value: 15, color: '#8FBC8F'},
-                {source: 'Geothermal', value: 10, color: '#FF6347'}
-            ];
-            
-            const maxValue = 50;
-            const spacing = 100;
-            
-            energyData.forEach((data, index) => {
-                const barHeight = (data.value / maxValue) * 250;
-                
-                const bar = document.createElement('div');
-                bar.className = 'bar';
-                bar.style.height = `${barHeight}px`;
-                bar.style.left = `${(index * spacing) + 50}px`;
-                bar.style.backgroundColor = data.color;
-                
-                const label = document.createElement('div');
-                label.className = 'bar-label';
-                label.textContent = data.source;
-                label.style.left = `${(index * spacing) + 50}px`;
-                
-                chart.appendChild(bar);
-                chart.appendChild(label);
-            });
-            
-            // Animate bars on scroll
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const bars = document.querySelectorAll('.bar');
-                        bars.forEach(bar => {
-                            bar.style.height = bar.style.height;
-                        });
-                    }
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #0c3d5a, #1c6e8c);
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(12, 61, 90, 0.9);
+    padding: 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #4ecdc4;
+    display: flex;
+    align-items: center;
+}
+
+.logo i {
+    margin-right: 0.5rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4ecdc4;
+}
+
+.hero {
+    text-align: center;
+    padding: 5rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+    font-size: 1.4rem;
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #4ecdc4;
+    color: #0c3d5a;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    border: 2px solid #4ecdc4;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #4ecdc4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+    color: #4ecdc4;
+}
+
+.energy-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.card i {
+    font-size: 3.5rem;
+    color: #4ecdc4;
+    margin-bottom: 1.5rem;
+}
+
+.card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.stat-box {
+    background: rgba(78, 205, 196, 0.2);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-box h3 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.energy-chart {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 4rem;
+    backdrop-filter: blur(10px);
+}
+
+.chart-container {
+    height: 300px;
+    position: relative;
+    margin-top: 2rem;
+}
+
+.bar {
+    position: absolute;
+    bottom: 0;
+    width: 50px;
+    border-radius: 5px 5px 0 0;
+    transition: height 0.5s;
+    height: 0; /* Start with height 0 for animation */
+}
+
+.bar-label {
+    position: absolute;
+    bottom: -30px;
+    text-align: center;
+    width: 50px;
+    font-size: 0.9rem;
+}
+
+.tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.tip {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.tip h3 {
+    color: #4ecdc4;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.tip i {
+    margin-right: 0.5rem;
+}
+
+footer {
+    background: #0c3d5a;
+    padding: 3rem 2rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-content p {
+    margin: 1.5rem 0;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.social-icons a {
+    color: #f5f5f5;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #4ecdc4;
+}
+
+.auth-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: rgba(255, 255, 255, 0.95);
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #0c3d5a;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 40px 12px 12px;
+    border: 2px solid #4ecdc4;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    background-color: #f0f9f9;
+    color: #0c3d5a;
+}
+
+.form-group input:focus {
+    border-color: #3bb3a3;
+    outline: none;
+    background-color: #e0f2f1;
+}
+
+.form-group input::placeholder {
+    color: #7f9a9a;
+}
+
+.form-group input[type="email"] {
+    background-image: url("data:image/svg+xml,%3csvg fill='none' stroke='%234ecdc4' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M4 4h16v16H4z'/%3e%3cpath d='M22 6l-10 7L2 6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 20px 20px;
+}
+
+.form-group input[type="password"] {
+    background-image: url("data:image/svg+xml,%3csvg fill='none' stroke='%234ecdc4' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='18' height='12' x='3' y='11' rx='2' ry='2'/%3e%3cpath d='M7 11V7a5 5 0 0 1 10 0v4'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 20px 20px;
+}
+
+.login-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: linear-gradient(45deg, #4ecdc4, #3bb3a3);
+    border: none;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(78, 205, 196, 0.6);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-btn:hover {
+    background: linear-gradient(45deg, #3bb3a3, #4ecdc4);
+    box-shadow: 0 6px 20px rgba(59, 179, 163, 0.8);
+}
+
+#googleSignInBtn {
+    margin-top: 20px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    .modal-content {
+        width: 90%;
+        margin: 20% auto;
+    }
+}
+
+/* Background slideshow styles */
+.slideshow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: fade 20s infinite;
+}
+
+.slideshow img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.slideshow img:nth-child(2) {
+    animation-delay: 5s;
+}
+
+.slideshow img:nth-child(3) {
+    animation-delay: 10s;
+}
+
+.slideshow img:nth-child(4) {
+    animation-delay: 15s;
+}
+
+@keyframes fade {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    25% { opacity: 1; }
+    35% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+   </style>
+   <script>
+    // Create energy chart
+document.addEventListener('DOMContentLoaded', function() {
+    const chart = document.getElementById('chart');
+    const energyData = [
+        {source: 'Solar', value: 45, color: '#FFD700'},
+        {source: 'Wind', value: 35, color: '#87CEEB'},
+        {source: 'Hydro', value: 25, color: '#4169E1'},
+        {source: 'Biomass', value: 15, color: '#8FBC8F'},
+        {source: 'Geothermal', value: 10, color: '#FF6347'}
+    ];
+    
+    const maxValue = 50;
+    const spacing = 100;
+    
+    energyData.forEach((data, index) => {
+        const barHeight = (data.value / maxValue) * 250;
+        
+        const bar = document.createElement('div');
+        bar.className = 'bar';
+        bar.style.left = `${(index * spacing) + 50}px`;
+        bar.style.backgroundColor = data.color;
+        bar.style.height = '0px'; // start at 0 for animation
+        
+        const label = document.createElement('div');
+        label.className = 'bar-label';
+        label.textContent = data.source;
+        label.style.left = `${(index * spacing) + 50}px`;
+        
+        chart.appendChild(bar);
+        chart.appendChild(label);
+
+        // Animate bar height after a short delay
+        setTimeout(() => {
+            bar.style.height = `${barHeight}px`;
+        }, 100 * index);
+    });
+    
+    // Optional: Animate bars on scroll (if you want to trigger animation only when visible)
+    /*
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const bars = document.querySelectorAll('.bar');
+                bars.forEach((bar, i) => {
+                    const data = energyData[i];
+                    const barHeight = (data.value / maxValue) * 250;
+                    bar.style.height = `${barHeight}px`;
                 });
-            }, {threshold: 0.5});
-            
-            observer.observe(document.querySelector('.energy-chart'));
+                observer.disconnect();
+            }
         });
-    </script>
+    }, {threshold: 0.5});
+
+    observer.observe(document.querySelector('.energy-chart'));
+    */
+
+    // Profile modal functionality
+    const profileBtn = document.getElementById('profileBtn');
+    const profileModal = document.getElementById('profileModal');
+    const closeProfileModal = document.getElementById('closeProfileModal');
+
+    profileBtn.addEventListener('click', () => {
+        profileModal.style.display = 'block';
+    });
+
+    closeProfileModal.addEventListener('click', () => {
+        profileModal.style.display = 'none';
+    });
+
+    window.addEventListener('click', (event) => {
+        if (event.target === profileModal) {
+            profileModal.style.display = 'none';
+        }
+    });
+
+    // Login form submission
+    const loginForm = document.getElementById('loginForm');
+    loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('email').value;
+        const password = document.getElementById('password').value;
+        if (email && password) {
+            alert('Login successful!');
+            profileModal.style.display = 'none';
+        } else {
+            alert('Please fill in all fields.');
+        }
+    });
+
+    // Google Sign-In callback
+    window.handleCredentialResponse = function(response) {
+        console.log("Encoded JWT ID token: " + response.credential);
+        // Here you can decode the JWT and update UI accordingly
+        alert("Google Sign-In successful! Token: " + response.credential);
+    };
+
+    // Initialize Google Sign-In
+    google.accounts.id.initialize({
+        client_id: "YOUR_CLIENT_ID",
+        callback: handleCredentialResponse
+    });
+
+    google.accounts.id.renderButton(
+        document.getElementById("googleSignInBtn"),
+        { theme: "outline", size: "large" }
+    );
+
+    google.accounts.id.renderButton(
+        document.getElementById("signInBtn"),
+        { theme: "outline", size: "medium" }
+    );
+
+    google.accounts.id.renderButton(
+        document.getElementById("signUpBtn"),
+        { theme: "outline", size: "medium" }
+    );
+
+    google.accounts.id.prompt(); // Display the One Tap prompt
+});
+
+   </script>
 </body>
 </html>
